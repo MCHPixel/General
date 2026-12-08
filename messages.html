@@ -175,7 +175,7 @@ https://tenor.com/de/view/vixenspiral-spiral-pinkspiral-pendulum-gif-27445762"
         const button = document.getElementById("generate");
 
         function generateUrl() {
-            const url = new URL("http://10.45.0.102:9000/hooks/notify");
+            const url = new URL("https://webhook.puppy.arpa/hooks/notify");
 
             if (messageInput.value.trim()) {
                 url.searchParams.set("msg", messageInput.value.trim());
